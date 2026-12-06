@@ -6,6 +6,8 @@
 - 安卓版：`apk/课表通-1.0.0.apk`，Android 5.0+，原生通知提醒 + 桌面小组件
 - 数据全部保存在本机浏览器 / App 的 localStorage，不上传服务器
 
+在线体验：<https://guojei.github.io/class-timetable/>
+
 > 本项目为个人学习作品，与任何学校或门户官方无关。
 
 ## 截图
