@@ -1,0 +1,10 @@
+﻿# 构建产物与本地密钥
+*.keystore
+*.jks
+*.idsig
+build/
+classes/
+dexout/
+gen/
+.temp/
+*.zip

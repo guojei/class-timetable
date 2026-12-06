@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">课表通</string>
+    <string name="widget_desc">显示正在上的课和下一节课，实时倒计时</string>
+</resources>
